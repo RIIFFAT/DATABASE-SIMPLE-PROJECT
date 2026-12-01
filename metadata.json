@@ -1,0 +1,6 @@
+{
+  "name": "BAUST Student Payment Management System",
+  "description": "Financial ERP and relational DBMS for Bangladesh Army University of Science and Technology (BAUST) student fees, invoicing, payments, dues, and receipts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
